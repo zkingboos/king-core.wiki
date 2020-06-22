@@ -1,3 +1,3 @@
-Welcome to the king-core wiki!
+Coming soon...
 
 > Examples will be posted here.
